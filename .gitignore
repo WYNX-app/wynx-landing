@@ -1,0 +1,16 @@
+﻿node_modules
+dist
+.next
+out
+.env
+.env*.local
+.DS_Store
+*.log
+.vercel
+.vscode
+
+# Binários grandes — hospedados em GitHub Releases
+public/downloads/*.exe
+public/downloads/*.zip
+public/downloads/*.dmg
+public/downloads/*.apk
